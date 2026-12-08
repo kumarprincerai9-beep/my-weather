@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather Dashboard</h1>
+        <p class="subtitle">Check Real-Time Weather Anywhere</p>
+
+        <!-- Search Section -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <!-- Current Weather -->
+        <div id="weatherBox" class="weather-box hidden">
+
+            <h2 id="cityName">City Name</h2>
+
+            <div id="weatherIcon" class="weather-icon">☀️</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="condition">Weather Condition</p>
+
+            <div class="details">
+
+                <div class="detail">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail">
+                    <h3>💨 Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+            </div>
+
+            <!-- Forecast -->
+            <h2 class="forecast-title">5-Day Forecast</h2>
+
+            <div id="forecast" class="forecast-container"></div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Weather Dashboard | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
